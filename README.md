@@ -1,4 +1,4 @@
-#Discord giude
+#Discord_giude
 <div dir="rtl">
 
 # آموزش جامع و ساده دیسکورد (از صفر تا ورود به Focus Lab)

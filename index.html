@@ -41,7 +41,7 @@
     h1 {
       margin-top: 0;
       font-size: 1.75rem;
-      line-height: 1.45;
+      line-height: 1.5;
     }
 
     h2 {
@@ -81,6 +81,17 @@
       unicode-bidi: isolate;
     }
 
+    .ltr-nowrap {
+      direction: ltr;
+      unicode-bidi: isolate;
+      white-space: nowrap;
+    }
+
+    .ltr-inline {
+      direction: ltr;
+      unicode-bidi: isolate;
+    }
+
     a {
       color: #9d90ff;
       text-decoration: none;
@@ -93,17 +104,11 @@
     .muted {
       color: var(--muted);
     }
-
-    hr {
-      border: 0;
-      border-top: 1px solid var(--border);
-      margin: 24px 0;
-    }
   </style>
 </head>
 <body>
   <main class="container">
-    <h1>آموزش جامع و ساده دیسکورد (از صفر تا ورود به Focus Lab)</h1>
+    <h1>آموزش جامع و ساده دیسکورد (از صفر تا ورود به <span class="ltr-nowrap">Focus Lab</span>)</h1>
     <p class="muted">
       اگر تا حالا اصلاً با دیسکورد کار نکردی یا اسمش برات ناآشناست، اصلاً نگران نباش. این راهنما همه‌چیز را از پایه و به زبان ساده توضیح می‌دهد.
     </p>
@@ -118,23 +123,23 @@
       نیازی نیست حتماً اپلیکیشن نصب کنی؛ <strong>روی مرورگر</strong> (کروم، سافاری، فایرفاکس) هم دقیقاً مثل یک سایت کار می‌کند.
     </p>
     <ol>
-      <li><strong>روی کامپیوتر یا مرورگر:</strong> وارد سایت <a href="https://discord.com" target="_blank" rel="noopener noreferrer">discord.com</a> شو و گزینه <strong>Open Discord in your browser</strong> (یا Download برای نصب برنامه) را بزن.</li>
-      <li><strong>روی گوشی:</strong> اپلیکیشن <strong>Discord</strong> را از گوگل‌پلی یا اپ‌استور دانلود کن.</li>
+      <li><strong>روی کامپیوتر یا مرورگر:</strong> وارد سایت <a href="https://discord.com" target="_blank" rel="noopener noreferrer"><span class="ltr-inline">discord.com</span></a> شو و گزینه <strong><span class="ltr-inline">Open Discord in your browser</span></strong> (یا <span class="ltr-inline">Download</span> برای نصب برنامه) را بزن.</li>
+      <li><strong>روی گوشی:</strong> اپلیکیشن <strong><span class="ltr-inline">Discord</span></strong> را از گوگل‌پلی یا اپ‌استور دانلود کن.</li>
       <li>
-        <strong>ساخت اکانت (Register):</strong>
+        <strong>ساخت اکانت (<span class="ltr-inline">Register</span>):</strong>
         <ul>
           <li>یک ایمیل معتبر وارد کن.</li>
           <li>یک نام کاربری (<code>Username</code>) و رمز عبور بساز.</li>
           <li>تاریخ تولدت را وارد کن و اکانت را بساز.</li>
-          <li><em>(مهم)</em>: به ایمیلت سر بزن و روی لینک تأیید (<strong>Verify Email</strong>) کلیک کن تا اکانتت کامل فعال شود.</li>
+          <li><em>(مهم)</em>: به ایمیلت سر بزن و روی لینک تأیید (<strong><span class="ltr-inline">Verify Email</span></strong>) کلیک کن تا اکانتت کامل فعال شود.</li>
         </ul>
       </li>
     </ol>
 
     <h2>۳. چطور وارد سرور Focus Lab شویم؟</h2>
     <ol>
-      <li>روی <strong>لینک دعوت</strong> (Invite Link) کلیک کن.</li>
-      <li>دکمه <strong>Accept Invite</strong> را بزن.</li>
+      <li>روی <strong>لینک دعوت</strong> (<span class="ltr-inline">Invite Link</span>) کلیک کن.</li>
+      <li>دکمه <strong><span class="ltr-inline">Accept Invite</span></strong> را بزن.</li>
       <li>تمام! الان داخل سرور هستی.</li>
     </ol>
 
@@ -143,7 +148,7 @@
       وقتی دیسکورد را باز می‌کنی (در لپ‌تاپ ۳ ستون می‌بینی؛ در گوشی با کشیدن صفحه به چپ و راست بینشان جابه‌جا می‌شوی):
     </p>
     <ul>
-      <li><strong>نوار خیلی باریک سمت چپ (لیست سرورها):</strong> آیکون سرورهایی که در آن عضوی اینجا قرار دارد. آیکون <strong>Focus Lab</strong> هم اینجا دیده می‌شود.</li>
+      <li><strong>نوار خیلی باریک سمت چپ (لیست سرورها):</strong> آیکون سرورهایی که در آن عضوی اینجا قرار دارد. آیکون <strong><span class="ltr-inline">Focus Lab</span></strong> هم اینجا دیده می‌شود.</li>
       <li><strong>ستون وسط (لیست کانال‌ها):</strong> اتاق‌های مختلف سرور که با علامت <code>#</code> شروع می‌شوند.</li>
       <li><strong>بخش اصلی (صفحه چت):</strong> پیام‌ها و گزارش‌های آن کانال اینجا نمایش داده می‌شود.</li>
       <li><strong>ستون سمت راست (لیست اعضا):</strong> افرادی که در سرور هستند (روی گوشی با زدن آیکون دو آدمک یا اسم کانال بالا دیده می‌شود).</li>
@@ -151,33 +156,33 @@
 
     <h2>۵. اصطلاحات مهم دیسکورد (به زبان ساده)</h2>
     <ul>
-      <li><strong>Server (سرور):</strong> کل فضای یک مجموعه (مثلاً <strong>Focus Lab</strong> مثل یک کتابخانه یا ساختمان کامل است).</li>
-      <li><strong>Category (دسته‌بندی):</strong> سرفصل‌هایی که کانال‌های مرتبط را زیر هم مرتب می‌کنند (مثل طبقات مختلف کتابخانه).</li>
+      <li><strong><span class="ltr-inline">Server</span> (سرور):</strong> کل فضای یک مجموعه (مثلاً <strong><span class="ltr-inline">Focus Lab</span></strong> مثل یک کتابخانه یا ساختمان کامل است).</li>
+      <li><strong><span class="ltr-inline">Category</span> (دسته‌بندی):</strong> سرفصل‌هایی که کانال‌های مرتبط را زیر هم مرتب می‌کنند (مثل طبقات مختلف کتابخانه).</li>
       <li>
-        <strong>Channel (کانال <code>#</code>):</strong> اتاق‌های جداگانه داخل سرور؛ هر کانال فقط برای یک کار مشخص است.
+        <strong><span class="ltr-inline">Channel</span> (کانال <code>#</code>):</strong> اتاق‌های جداگانه داخل سرور؛ هر کانال فقط برای یک کار مشخص است.
         <ul>
-          <li><strong>کانال متنی (Text Channel):</strong> علامت <code>#</code> دارد و فقط برای نوشتن متن است.</li>
-          <li><strong>کانال فقط‌خواندنی (Read-only):</strong> فقط ادمین پیام می‌گذارد (مثل <code>#welcome-and-rules</code>).</li>
+          <li><strong>کانال متنی (<span class="ltr-inline">Text Channel</span>):</strong> علامت <code>#</code> دارد و فقط برای نوشتن متن است.</li>
+          <li><strong>کانال فقط‌خواندنی (<span class="ltr-inline">Read-only</span>):</strong> فقط ادمین پیام می‌گذارد (مثل <code>#welcome-and-rules</code>).</li>
         </ul>
       </li>
-      <li><strong>Role (رول / نقش):</strong> برچسبی که کنار اسمت قرار می‌گیرد (مثلاً رشته یا هدف مطالعه‌ات) تا بقیه بدانند روی چه چیزی تمرکز داری.</li>
-      <li><strong>DM (دایرکت مسیج):</strong> چت خصوصی با یک نفر (آیکون آبی‌رنگ دیسکورد در بالاترین قسمت لیست سرورها).</li>
+      <li><strong><span class="ltr-inline">Role</span> (رول / نقش):</strong> برچسبی که کنار اسمت قرار می‌گیرد (مثلاً رشته یا هدف مطالعه‌ات) تا بقیه بدانند روی چه چیزی تمرکز داری.</li>
+      <li><strong><span class="ltr-inline">DM</span> (دایرکت مسیج):</strong> چت خصوصی با یک نفر (آیکون آبی‌رنگ دیسکورد در بالاترین قسمت لیست سرورها).</li>
     </ul>
 
     <h2>۶. ابزارهای پرکاربرد داخل چت</h2>
     <ul>
-      <li><strong>Reaction (ری‌اکشن / واکنش):</strong> برای شلوغ نشدن سرور، به‌جای فرستادن پیام‌های کوتاه مثل «عالی» یا «مرسی»، روی پیام نگه دار (یا در کامپیوتر موس را ببر رویش) و یک ایموجی بزن.</li>
-      <li><strong>Reply (پاسخ):</strong> اگر می‌خواهی مستقیم جواب پیام خاصی را بدهی، روی آن راست‌کلیک کن (یا در گوشی نگه دار) و <strong>Reply</strong> را بزن.</li>
-      <li><strong>Pin (پین / سنجاق):</strong> پیام‌های مهم هر کانال بالای صفحه سنجاق می‌شوند. با زدن روی <strong>آیکون سنجاق (Pins)</strong> در نوار بالای کانال می‌توانی همه‌شان را یک‌جا ببینی.</li>
-      <li><strong>Mention (<code>@</code>):</strong> اگر بخواهی کسی را صدا بزنی، قبل از اسمش <code>@</code> بگذار.</li>
+      <li><strong><span class="ltr-inline">Reaction</span> (ری‌اکشن / واکنش):</strong> برای شلوغ نشدن سرور، به‌جای فرستادن پیام‌های کوتاه مثل «عالی» یا «مرسی»، روی پیام نگه دار (یا در کامپیوتر موس را ببر رویش) و یک ایموجی بزن.</li>
+      <li><strong><span class="ltr-inline">Reply</span> (پاسخ):</strong> اگر می‌خواهی مستقیم جواب پیام خاصی را بدهی، روی آن راست‌کلیک کن (یا در گوشی نگه دار) و <strong><span class="ltr-inline">Reply</span></strong> را بزن.</li>
+      <li><strong><span class="ltr-inline">Pin</span> (پین / سنجاق):</strong> پیام‌های مهم هر کانال بالای صفحه سنجاق می‌شوند. با زدن روی <strong>آیکون سنجاق (<span class="ltr-inline">Pins</span>)</strong> در نوار بالای کانال می‌توانی همه‌شان را یک‌جا ببینی.</li>
+      <li><strong><span class="ltr-inline">Mention</span> (<code>@</code>):</strong> اگر بخواهی کسی را صدا بزنی، قبل از اسمش <code>@</code> بگذار.</li>
     </ul>
 
     <h2>۷. تنظیم نوتیفیکیشن (خیلی مهم!)</h2>
     <p>برای اینکه دیسکورد مدام بهت نوتیفیکیشن ندهد و تمرکزت به‌هم نخورد:</p>
     <ol>
-      <li>روی اسم <strong>Focus Lab</strong> (بالای لیست کانال‌ها) بزن.</li>
-      <li>وارد <strong>Notification Settings</strong> شو.</li>
-      <li>گزینه <strong>Only @mentions</strong> را انتخاب کن.</li>
+      <li>روی اسم <strong><span class="ltr-inline">Focus Lab</span></strong> (بالای لیست کانال‌ها) بزن.</li>
+      <li>وارد <strong><span class="ltr-inline">Notification Settings</span></strong> شو.</li>
+      <li>گزینه <strong><span class="ltr-inline">Only @mentions</span></strong> را انتخاب کن.</li>
     </ol>
     <p>اینطوری فقط وقتی کسی مستقیماً اسم تو را صدا بزند یا پیام خیلی مهمی برای همه بگذارد خبرت می‌شود.</p>
 
